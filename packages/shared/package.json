@@ -1,0 +1,17 @@
+{
+  "name": "@offerhub/shared",
+  "private": true,
+  "version": "0.0.0",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "big.js": "^7.0.1",
+    "nanoid": "^5.0.0"
+  },
+  "devDependencies": {
+    "@types/big.js": "^6.2.2"
+  }
+}
